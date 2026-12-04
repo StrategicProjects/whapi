@@ -12,7 +12,10 @@ Authors@R: c(
             person("Marcos", "Wasiliew", email = "marcos.wasiliew@gmail.com", role = "aut",
                    comment = c(ORCID = "0009-0004-4694-3159")),
             person("Júlia", "Nascimento Barreto", email = "juliabarreto@gd.seplag.pe.gov.br", role = "aut",
-                   comment = c(ORCID = "0009-0004-2851-7770")))
+                   comment = c(ORCID = "0009-0004-2851-7770")),
+            person("Hortênsia", "Nunes Braz de Oliveira",
+                   email = "hortensia.nunes@condepefidem.pe.gov.br", role = "aut",
+                   comment = c(ORCID = "0009-0002-3638-7211")))
 Description: Provides an 'R' interface to the 'Whapi' 'API' <https://whapi.cloud>, enabling sending and receiving 'WhatsApp' messages directly from 'R'. Functions include sending text, images, documents, stickers, geographic locations, and interactive messages (buttons and lists). Also includes 'webhook' parsing utilities and channel health checks.
 License: MIT + file LICENSE
 URL: https://github.com/StrategicProjects/whapi/
